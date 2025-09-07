@@ -1,0 +1,5 @@
+{
+  "name": "Tiny Wins",
+  "description": "A motivational app where parents can create challenges for their children. The app uses AI to generate either playful content for the child or expert tips for the parent to encourage completion of the challenges.",
+  "requestFramePermissions": []
+}
